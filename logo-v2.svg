@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 82" role="img" aria-label="Rishabh Daga typographic logo">
+  <title>Rishabh Daga</title>
+  <defs>
+    <style><![CDATA[
+      @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,300&family=DM+Sans:wght@400&display=swap');
+    ]]></style>
+  </defs>
+
+  <!-- ── TYPOGRAPHIC MARK ── -->
+
+  <!-- Primary: first name in large italic serif -->
+  <text x="6" y="64"
+        font-family="'Cormorant Garamond', 'Palatino Linotype', 'Book Antiqua', Georgia, serif"
+        font-style="italic"
+        font-weight="300"
+        font-size="48"
+        letter-spacing="-0.5"
+        fill="#C4A35A">Rishabh</text>
+
+  <!-- Baseline rule — spans from name start to far right edge -->
+  <line x1="6" y1="72" x2="184" y2="72"
+        stroke="#C4A35A" stroke-width="0.55" stroke-opacity="0.28"/>
+
+  <!-- Surname: tracked sans, right-anchored to rule end -->
+  <text text-anchor="end"
+        x="184" y="81"
+        font-family="'DM Sans', 'Gill Sans MT', Optima, 'Helvetica Neue', Arial, sans-serif"
+        font-weight="400"
+        font-size="9.5"
+        letter-spacing="7"
+        fill="#C4A35A"
+        fill-opacity="0.62">DAGA</text>
+</svg>
